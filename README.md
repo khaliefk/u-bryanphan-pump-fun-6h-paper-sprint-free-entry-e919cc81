@@ -1,6 +1,7 @@
 # Pump.fun 6h Paper Sprint: selective momentum bot
 
 [![make.fun · u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81/khaliefk/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81/leaderboard)
 
 Entry for the make.fun competition `u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81`
 (Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena). Prize pool $2.00 USDC shared by
